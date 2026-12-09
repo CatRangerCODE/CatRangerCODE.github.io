@@ -35,8 +35,8 @@ const certificates = [
   },
   {
     code: 'CPE-20-01',
-    subject: 'C++, entry level',
-    issuer: 'C++ Institute',
+    subject: 'Certified Entry-Level C++ Programmer',
+    issuer: 'C++ Institute · Dec 2026',
     status: 'certified',
     badge: 'assets/badges/cpe-20-01.png',
     verify: 'https://verify.openedg.org/?id=eMrH.HODs.dtk6'
